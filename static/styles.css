@@ -1,0 +1,197 @@
+:root{
+  --line: rgba(255,255,255,.45);
+  --text: #eaf2ff;
+  --input-bg: #f3f6ff;
+  --input-border: #cfd8ee;
+}
+
+*{ box-sizing:border-box; }
+
+html, body{
+  height: 100%;
+}
+
+body{
+  margin:0;
+  background:#000;
+  font-family: "Times New Roman", Georgia, serif;
+}
+
+/* Pantalla completa con IMAGEN DE FONDO */
+.window{
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  /* 👇 Tu imagen de fondo */
+  background-image: url("/static/cinepolito_logo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;     /* llena toda la pantalla */
+  background-color: #000;
+}
+
+/* Texto arriba */
+.top-title{
+  position:absolute;
+  top: 10px;
+  left: 18px;
+  color: rgba(255,255,255,.85);
+  font-size: 18px;
+  font-style: italic;
+  z-index: 10;
+}
+
+/* Caja “Cinepolis” arriba al centro */
+.brand-small{
+  position:absolute;
+  top: 30px;
+  left: 0;
+  right: 0;
+  text-align:center;
+  color:#0a0a0a;
+  font-size: 36px;
+  font-style: italic;
+  font-weight: 700;
+  background: rgba(255,255,255,.65);
+  width: 260px;
+  margin: 0 auto;
+  border-radius: 2px;
+  padding: 4px 0 6px;
+  z-index: 10;
+}
+
+/* Grupos tipo WinForms */
+.group{
+  position:absolute;
+  border: 2px solid var(--line);
+  padding: 22px 16px 16px;
+  color: var(--text);
+  z-index: 10;
+
+  /* para que se lean encima del fondo */
+  background: rgba(0,0,0,.15);
+  backdrop-filter: blur(1px);
+}
+
+.group-title{
+  position:absolute;
+  top: -16px;
+  left: 10px;
+  padding: 0 10px;
+  color: rgba(255,255,255,.9);
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+/* POSICIONES (ajústalas si tu pantalla es muy distinta) */
+.entradas{
+  top: 120px;
+  left: 120px;
+  width: 520px;
+  height: 240px;
+}
+
+.salidas{
+  top: 150px;
+  right: 160px;
+  width: 360px;
+  height: 170px;
+}
+
+.acciones{
+  bottom: 130px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 380px;
+  height: 120px;
+}
+
+/* Form grid */
+.form-grid{
+  display:grid;
+  grid-template-columns: 210px 1fr;
+  gap: 14px 16px;
+  align-items:center;
+  margin-top: 8px;
+}
+
+.lbl{
+  font-size: 22px;
+  font-style: italic;
+  color: rgba(255,255,255,.92);
+}
+
+/* Inputs */
+.txt{
+  height: 28px;
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  padding: 2px 8px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.txt.pay{
+  width: 150px;
+}
+
+/* Radios */
+.radio-row{
+  display:flex;
+  gap: 18px;
+  align-items:center;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  color: rgba(255,255,255,.95);
+}
+
+.radio input{
+  transform: translateY(1px);
+}
+
+/* Salidas row */
+.salidas-row{
+  display:flex;
+  gap: 18px;
+  align-items:center;
+  margin-top: 22px;
+  justify-content: center;
+}
+
+.error-box{
+  margin-top: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #ffd7dd;
+  text-align: center;
+}
+
+/* Botones */
+.actions-row{
+  display:flex;
+  justify-content:center;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.btn{
+  display:inline-block;
+  min-width: 120px;
+  text-align:center;
+  padding: 8px 12px;
+  background: #efefef;
+  border: 1px solid #9b9b9b;
+  color:#111;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-decoration:none;
+  cursor:pointer;
+}
+
+.btn:active{
+  transform: translateY(1px);
+}
